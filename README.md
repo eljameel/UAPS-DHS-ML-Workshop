@@ -33,3 +33,17 @@ Hands-on machine learning practicals with Demographic and Health Surveys (DHS) d
    - **Day 3 (Imbalanced Outcome):** Compare baseline models against **Class Weighting** (`class_weight='balanced'` / `scale_pos_weight`) and **SMOTEN** resampling inside leakage-free folds.
 4. **Survey-Weighted Independent Test Evaluation:** Evaluate population-weighted Accuracy, Balanced Accuracy, Sensitivity, Specificity, AUROC, PR-AUC, and confusion matrices.
 5. **Explainable AI (SHAP):** Interpret global predictor importance, category-level beeswarm distributions, individual local waterfalls, and an interactive "What-If" DHS profile simulator.
+
+---
+
+## Additional Resources
+**Day 2**
+- **Presentation Slides:** [Download Day 2 Workshop Slides (PDF)](YOUR_SLIDES_LINK)
+- **Dataset:** [ZZIR62FL_Clean_ANC8_ANC4_Workshop.dta](ZZIR62FL_Clean_ANC8_ANC4_Workshop.dta)
+- **Video Presentation:** [Watch Day 2 Presentation on YouTube](YOUR_YOUTUBE_LINK)
+
+**Day 3**
+- **Presentation Slides:** [Download Day 3 Workshop Slides (PDF)](YOUR_SLIDES_LINK)
+- **Dataset:** [ZZIR62FL_Clean_ANC8_ANC4_Workshop.dta](ZZIR62FL_Clean_ANC8_ANC4_Workshop.dta)
+- **Video Presentation:** [Watch Day 3 Presentation on YouTube](YOUR_YOUTUBE_LINK)
+  
