@@ -38,9 +38,9 @@ Hands-on machine learning practicals with Demographic and Health Surveys (DHS) d
 
 ## Additional Resources
 **Day 2**
-- **Presentation Slides:** [Download Day 2 Workshop Slides (PDF)](YOUR_SLIDES_LINK)
+- **Presentation Slides:** [Download Day 2 Workshop Slides (PDF)](<Visual Guide to Machine Learning with DHS Data  The ANC8 Practical _git.pdf>)
 - **Dataset:** [ZZIR62FL_Clean_ANC8_ANC4_Workshop.dta](ZZIR62FL_Clean_ANC8_ANC4_Workshop.dta)
-- **Video Presentation:** [Watch Day 2 Presentation on YouTube](https://youtu.be/rwbjeNBP-N8?si=Uem7xccQLgYSZABs)
+- **Video Presentation:** [Watch Day 2 Presentation on YouTube](https://youtu.be/rwbjeNBP-N8)
 
 **Day 3**
 - **Presentation Slides:** [Download Day 3 Workshop Slides (PDF)](YOUR_SLIDES_LINK)
